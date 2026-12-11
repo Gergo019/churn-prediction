@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+CLAUDE.md
+.env
+data/raw/
+data/processed/
+mlruns/
+mlartifacts/
+.DS_Store
