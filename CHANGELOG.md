@@ -9,4 +9,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Data cleaning module `churn.clean` and the exploratory analysis notebook `01_eda.ipynb`.
 - Contribution rules, PR and issue templates, CI workflow and Dependabot configuration.
