@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 2026-12-11, #4: exploratory data analysis
+
+- Added `churn.clean` with tests: the 11 blank `TotalCharges` values (all `tenure == 0`) become 0.0, `SeniorCitizen` becomes No/Yes and `Churn` becomes boolean. A blank with `tenure > 0` raises, so a changed source file fails loudly.
+- Added `notebooks/01_eda.ipynb`: data-quality checks, target balance (26.5% churn), numeric and categorical churn drivers, and a leakage review. Two summary figures go to `reports/figures/`.
+- Main findings: tenure, contract type, fiber internet, electronic-check payment and missing support add-ons are the strongest associations; gender and phone service show none.
+- Found that macOS marks the editable-install `.pth` file in `.venv` as hidden, which Python 3.12 then skips, so `import churn` fails. Cleared the flag locally; a durable fix is still open.
+
 ## 2026-12-10, #1: workflow setup
 
 - Created the public repo with an MIT licence and the Python `.gitignore`, and added ignores for data, `.env` and MLflow output, so raw data and secrets can never be committed by accident.
