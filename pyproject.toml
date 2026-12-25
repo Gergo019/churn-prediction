@@ -14,7 +14,7 @@ authors = [{ name = "Gergo Feiler" }]
 # Modelling libraries (lightgbm, shap, lifelines, mlflow, fastapi) are added
 # in the phase that first needs them, so the base install stays small.
 dependencies = [
-    "pandas>=3.1.1",
+    "pandas>=3.1.2",
     "numpy>=2.4.6",
     "scikit-learn>=1.9.1",
     "matplotlib>=3.11.2",
@@ -24,8 +24,8 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.6",
-    "jupyterlab>=4.6.6",
+    "ruff>=0.17.7",
+    "jupyterlab>=4.6.7",
     "nbstripout>=0.9.2",
 ]
 
